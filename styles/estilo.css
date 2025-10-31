@@ -1,0 +1,78 @@
+/* - Fondo y cabecera */
+
+/* Estilo general del cuerpo */
+body {
+  background-image: url("../images/art-background4.jpg"); 
+  background-size: cover; /* la imagen se adapta al tamaño del navegador */
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: "Six Caps", Arial, sans-serif; 
+  color: white;
+  text-align: center;
+  height: 100vh;
+}
+
+/* Cabecera */
+header {
+  background-color: rgba(0, 0, 0, 0.5); /* semitransparente */
+  padding: 2em;
+}
+
+header h1 {
+  font-size: 3em;
+  letter-spacing: 2px;
+  margin-bottom: 0.3em;
+}
+
+header h2 {
+  font-size: 1.5em;
+  opacity: 0.8;
+}
+
+/* - Contenido principal y pie de página */
+
+/* Bloque del artículo */
+article {
+  background-color: rgba(255, 255, 255, 0.8); /* blanco semitransparente */
+  color: black;
+  width: 60%;
+  margin: 3em auto;
+  padding: 2em;
+  border-radius: 10px;
+}
+
+/* Títulos dentro del artículo */
+article h2 {
+  font-size: 2em;
+  margin-bottom: 0.5em;
+}
+
+/* Párrafos dentro del artículo */
+article p {
+  font-size: 1.2em;
+  margin-bottom: 1em;
+}
+
+/* Footer dentro del artículo */
+article footer {
+  background-color: rgba(0, 0, 0, 0.6); /* negro semitransparente */
+  color: white;
+  padding: 1em;
+  border-radius: 8px;
+}
+
+/* Estilo de los enlaces y los íconos dentro del footer */
+article footer a {
+  color: #ff8800;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+article footer a:hover {
+  text-decoration: underline;
+}
+
+article footer img {
+  vertical-align: middle;
+  margin-left: 5px;
+}
